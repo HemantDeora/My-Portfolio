@@ -1,8 +1,7 @@
 // eslint-disable-next-line no-unused-vars
 import { motion, useAnimation } from "framer-motion";
 import { useEffect } from "react";
-import profilePhoto1 from "../assets/Raushan.png"; // rename image if needed
-import profilePhoto2 from "../assets/raushan.jpg"; // rename image if needed
+
 import Hemant from "../assets/Hemant.jpeg"; // new image for Hemant
 
 const About = () => {
@@ -135,14 +134,7 @@ const About = () => {
                 className="relative w-full h-full preserve-3d"
                 animate={controls}
               >
-                {/* Front Photo */}
-                <div className="absolute w-full h-full backface-hidden">
-                  <img
-                    src={profilePhoto1}
-                    alt="Raushan Singh"
-                    className="w-full h-full object-cover rounded-xl border-4 border-white dark:border-dark-700 shadow-xl"
-                  />
-                </div>
+                
 
                 {/* Info Card */}
                 <div
